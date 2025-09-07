@@ -1,3 +1,4 @@
+
 import 'package:birthday_reminder/page/HomePage.dart';
 import 'package:flutter/material.dart';
 
@@ -13,6 +14,11 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        appBarTheme: AppBarTheme(
+          backgroundColor: Colors.deepPurple,
+          foregroundColor: Colors.white
+        ),
+        scaffoldBackgroundColor: Colors.white
       ),
       home: HomePage()
     );
